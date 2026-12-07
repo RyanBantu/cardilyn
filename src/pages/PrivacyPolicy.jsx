@@ -21,168 +21,190 @@ export default function PrivacyPolicy() {
       <main className="privacy-main">
         <h1>Cardilyn Privacy Policy</h1>
         <p className="privacy-meta">
-          Last updated: September 26, 2026 · Contact:{' '}
+          Last updated: December 7, 2026 · Contact:{' '}
           <a href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a>
         </p>
 
         <section className="privacy-card">
           <h2>Overview</h2>
           <p>
-            Cardilyn (“we”, “us”) is a personal organizer for family health information —
-            medications, vitals, visits, Health sync, and optional clinician sharing. It is{' '}
-            <strong>not</strong> a medical device and does not diagnose, treat, or provide
-            clinical decision support. Always follow advice from a qualified clinician.
+            Cardilyn (“we”, “us”) is a personal organizer for your medicines, health log and
+            doctor visits. It is <strong>not</strong> a medical device and does not diagnose,
+            treat, or provide clinical decision support. Always follow advice from a qualified
+            clinician.
           </p>
           <p>
             This policy covers the Cardilyn mobile apps on <strong>iOS</strong> and{' '}
-            <strong>Android</strong>, and related pages on this website (including privacy and
-            account-deletion pages). Educational heart-anatomy content on the site is for
-            learning only and is not medical advice.
+            <strong>Android</strong>, and related pages on this website. The two apps work
+            differently:
+          </p>
+          <ul>
+            <li>
+              <strong>iOS (iPhone)</strong> — no account and no sign-in. Everything stays on your
+              iPhone. See <a href="#ios">Cardilyn for iOS</a>.
+            </li>
+            <li>
+              <strong>Android</strong> — optional family sharing and clinician features that use
+              a Cardilyn account and Google Firebase. See{' '}
+              <a href="#android">Cardilyn for Android</a>.
+            </li>
+          </ul>
+          <p>
+            Educational heart-anatomy content on this site is for learning only and is not
+            medical advice.
           </p>
         </section>
 
-        <section className="privacy-card">
-          <h2>Account types</h2>
+        <section className="privacy-card" id="ios">
+          <h2>Cardilyn for iOS</h2>
+          <h3>No account, no servers</h3>
+          <ul>
+            <li>Cardilyn on iPhone does not need an account and has no sign-in.</li>
+            <li>
+              Everything you enter (medicines, dose history, vitals, symptoms, doctors, visits) is
+              stored <strong>only on your iPhone</strong>, protected by iOS data protection.
+            </li>
+            <li>
+              We do not collect, upload, sell or share your data. The iOS app has no analytics,
+              crash reporting, advertising or tracking, and it does not use Firebase or Google
+              Sign-In.
+            </li>
+          </ul>
+          <h3>Apple Health</h3>
+          <ul>
+            <li>
+              If you connect Apple Health, Cardilyn only <strong>reads</strong> heart rate, steps
+              and ECG summaries to show them on screen.
+            </li>
+            <li>
+              Health data is never written to Apple Health, never uploaded, and never used for
+              advertising.
+            </li>
+            <li>
+              You can turn off access in iOS Settings → Privacy &amp; Security → Health.
+            </li>
+          </ul>
+          <h3>Reminders</h3>
+          <ul>
+            <li>
+              Medicine and visit reminders are scheduled as local notifications on your iPhone.
+            </li>
+          </ul>
+          <h3>Sending reports to your doctor</h3>
+          <ul>
+            <li>A PDF report is created on your iPhone only when you ask for it.</li>
+            <li>
+              It leaves your device only when you choose to send it with Mail, WhatsApp or
+              another app from the share sheet. That app’s own privacy policy then applies.
+            </li>
+          </ul>
+          <h3>Deleting your data</h3>
+          <ul>
+            <li>
+              Use <strong>Settings → Erase all data</strong> in the app, or delete the app. Because
+              we hold no copy, there is no account to delete and nothing for us to erase on a
+              server.
+            </li>
+            <li>
+              Data in Apple Health is managed by Apple and is not removed by Cardilyn.
+            </li>
+          </ul>
+        </section>
+
+        <section className="privacy-card" id="android">
+          <h2>Cardilyn for Android</h2>
+          <p>
+            Everything in this section applies to the <strong>Android app only</strong>.
+          </p>
+          <h3>Account types</h3>
           <ul>
             <li>
               <strong>Family / patient accounts</strong> — create a shared family health space,
               invite members, log medications and vitals, schedule visits, and optionally sync
-              health samples.
+              Health Connect samples.
             </li>
             <li>
               <strong>Doctor accounts</strong> — register with identity and credential details,
               verify email, and (after review) connect with patients who approve access.
             </li>
           </ul>
-        </section>
 
-        <section className="privacy-card">
-          <h2>How you sign in (logins)</h2>
+          <h3>How you sign in</h3>
           <p>
-            Cardilyn uses <strong>Firebase Authentication</strong> (Google Firebase). You can
-            create or access an account with:
+            The Android app uses <strong>Firebase Authentication</strong> (Google Firebase). You
+            can create or access an account with:
           </p>
           <ul>
             <li>
-              <strong>Email and password</strong> — you provide an email address and password.
-              Passwords are handled by Firebase Auth (we do not store plaintext passwords on our
-              own servers).
+              <strong>Email and password</strong> — passwords are handled by Firebase Auth (we do
+              not store plaintext passwords on our own servers).
             </li>
             <li>
-              <strong>Continue with Google</strong> — available on both iOS and Android. Google
-              Sign-In returns an identity token that Firebase uses to create or sign into your
-              Cardilyn account. We receive your Google account <strong>email</strong> and basic
-              profile information Google provides for sign-in (such as display name). We do{' '}
-              <strong>not</strong> receive your Google password.
+              <strong>Continue with Google</strong> — Google Sign-In returns an identity token that
+              Firebase uses to create or sign into your Cardilyn account. We receive your Google
+              account <strong>email</strong> and basic profile information (such as display
+              name). We do <strong>not</strong> receive your Google password.
             </li>
           </ul>
           <p>
-            Doctor accounts may also complete <strong>email verification</strong> through
-            Firebase Auth (a link sent to your inbox) as part of registration.
+            Doctor accounts also complete <strong>email verification</strong> through Firebase
+            Auth (a link sent to your inbox). Signing out ends the local session.
           </p>
-          <p>
-            You may be able to reset a forgotten email/password via Firebase Auth password-reset
-            flows where enabled in the app. Google Sign-In accounts are recovered through your
-            Google account.
-          </p>
-          <p>
-            Signing out ends the local session. Deleting your account is described below and at{' '}
-            <Link to="/delete-account/">Delete account</Link>.
-          </p>
-        </section>
 
-        <section className="privacy-card">
-          <h2>What we collect and store</h2>
-          <h3>Account and profile</h3>
-          <ul>
-            <li>Email address</li>
-            <li>Display name / first and last name you enter</li>
-            <li>Account role (family/patient or doctor)</li>
-            <li>
-              Authentication identifiers from Firebase (and, for Google Sign-In, the linked Google
-              account email / profile fields Firebase stores)
-            </li>
-            <li>Email-verification status for doctor registration</li>
-          </ul>
-          <h3>Family and sharing</h3>
-          <ul>
-            <li>Family membership, member list, and invite emails you send</li>
-            <li>Email directory entries used to match invites to accounts</li>
-          </ul>
-          <h3>Health and care information you enter</h3>
-          <ul>
-            <li>Medications, doses, schedules, and taken/skipped logs</li>
-            <li>
-              Vitals and health logs (for example blood pressure, glucose, weight, pulse,
-              temperature, notes, symptoms)
-            </li>
-            <li>Doctor contacts, appointments, and visit reminders</li>
-            <li>Clinical notes and other records you choose to save</li>
-            <li>
-              Patient–doctor links and access requests you approve or decline
-            </li>
-          </ul>
-          <h3>Optional device health sync</h3>
-          <ul>
-            <li>
-              <strong>iOS — Apple Health / HealthKit</strong> (only after you connect and grant
-              access): for example heart rate, steps, ECG summaries, and other types you allow
-            </li>
-            <li>
-              <strong>Android — Health Connect</strong> (only after you connect and grant
-              access): for example heart rate, steps, blood pressure, weight, and blood glucose
-            </li>
-          </ul>
+          <h3>What we collect and store</h3>
           <p>
-            HealthKit and Health Connect data stay on your device until you opt in and sync into
-            Cardilyn. You can revoke access in system settings at any time.
+            <strong>Account and profile:</strong> email address, name you enter, account role
+            (family/patient or doctor), Firebase authentication identifiers (and, for Google
+            Sign-In, the linked Google email / profile fields), and doctor email-verification
+            status.
           </p>
-          <h3>Doctor verification</h3>
-          <ul>
-            <li>
-              Identity and credential fields you submit (for example legal name, phone,
-              registration/council details, specialty, workplace)
-            </li>
-            <li>Optional profile photo</li>
-            <li>Review status and related notes</li>
-          </ul>
-          <h3>Device and app technical data</h3>
-          <ul>
-            <li>On-device Firestore cache for offline use</li>
-            <li>Local notification / reminder schedules for medications and visits</li>
-            <li>
-              Standard Firebase / Google Cloud operational data needed to run Authentication and
-              Firestore (for example account IDs, timestamps)
-            </li>
-          </ul>
           <p>
-            Cardilyn does <strong>not</strong> use advertising ID for ads. We removed advertising
-            ID collection from the Android app. We do not sell your health data.
+            <strong>Family and sharing:</strong> family membership, member list, invite emails
+            you send, and email-directory entries used to match invites to accounts.
           </p>
-        </section>
+          <p>
+            <strong>Health and care information you enter:</strong> medications, doses,
+            schedules and taken/skipped logs; vitals and health logs (for example blood
+            pressure, glucose, weight, pulse, temperature, notes, symptoms); doctor contacts,
+            appointments and visit reminders; clinical notes; and patient–doctor links and
+            access requests you approve or decline.
+          </p>
+          <p>
+            <strong>Health Connect (optional):</strong> only after you connect and grant read
+            access — heart rate, steps, blood pressure, weight and blood glucose. Samples you
+            choose to sync are saved to your family space in Cloud Firestore. You can revoke
+            access in Health Connect settings at any time.
+          </p>
+          <p>
+            <strong>Doctor verification:</strong> identity and credential fields you submit (for
+            example legal name, phone, registration/council details, specialty, workplace), an
+            optional profile photo, and review status.
+          </p>
+          <p>
+            <strong>Technical data:</strong> an on-device Firestore cache for offline use, local
+            reminder schedules, and standard Firebase / Google Cloud operational data needed to
+            run Authentication and Firestore (for example account IDs, timestamps).
+          </p>
+          <p>
+            The Android app does <strong>not</strong> use the advertising ID and does not include
+            analytics or advertising SDKs.
+          </p>
 
-        <section className="privacy-card">
-          <h2>Where data is stored</h2>
+          <h3>Where data is stored</h3>
           <ul>
             <li>
               <strong>Firebase Authentication</strong> and <strong>Cloud Firestore</strong>{' '}
               (Google Firebase / Google Cloud)
             </li>
             <li>On-device Firestore cache and local reminder schedules</li>
-            <li>
-              Apple Health and Health Connect keep their own copies on device until you sync
-              selected samples into Cardilyn
-            </li>
           </ul>
-        </section>
 
-        <section className="privacy-card">
-          <h2>How we use data</h2>
+          <h3>How we use data</h3>
           <ul>
             <li>Authenticate you and keep you signed in securely</li>
             <li>Provide your shared family health workspace</li>
             <li>Schedule medication and visit reminders on your device</li>
-            <li>Show synced HealthKit / Health Connect samples you allow</li>
+            <li>Show Health Connect samples you allow</li>
             <li>Generate PDF health reports you choose to create</li>
             <li>
               Support doctor registration, email verification, review, and patient–doctor access
@@ -190,10 +212,8 @@ export default function PrivacyPolicy() {
             </li>
             <li>Respond to support and account-deletion requests</li>
           </ul>
-        </section>
 
-        <section className="privacy-card">
-          <h2>Sharing</h2>
+          <h3>Sharing</h3>
           <ul>
             <li>
               <strong>Family members</strong> you invite can view and edit shared family health
@@ -207,43 +227,28 @@ export default function PrivacyPolicy() {
               report, you choose the destination; that copy is outside Cardilyn
             </li>
             <li>
-              <strong>Service providers:</strong> Google Firebase (Auth, Firestore); Apple
-              (HealthKit on iOS); Google Health Connect on Android. They process data under their
-              terms to provide those services
-            </li>
-            <li>
-              <strong>Website contribution form</strong> (on this site) may use FormSubmit to
-              deliver messages to {SUPPORT_EMAIL}; that form is separate from mobile account
-              health data
+              <strong>Service providers:</strong> Google Firebase (Auth, Firestore) and Google
+              Health Connect, under their own terms
             </li>
           </ul>
-          <p>We do not sell personal or health data to data brokers or advertisers.</p>
-        </section>
 
-        <section className="privacy-card">
-          <h2>Your choices and rights</h2>
+          <h3>Your choices</h3>
           <ul>
             <li>Edit or delete logs and records inside the app</li>
             <li>Leave or be removed from a family</li>
+            <li>Revoke Health Connect access in system settings</li>
             <li>
-              Disconnect Apple Health (iOS Settings → Privacy &amp; Security → Health) or revoke
-              Health Connect access on Android
-            </li>
-            <li>
-              Delete your account in <strong>Settings → Delete account</strong>, or follow{' '}
+              Delete your account in <strong>Settings → Delete account</strong>, or follow the{' '}
               <Link to="/delete-account/">delete-account instructions</Link> (including email
               request). Verified deletion requests are handled within 30 days
             </li>
-            <li>Sign out to end the local session</li>
           </ul>
-        </section>
 
-        <section className="privacy-card">
-          <h2>Data retention</h2>
+          <h3>Data retention</h3>
           <p>
-            We keep account and family health data while your account is active so the app can
-            work. After you delete your account (or we complete a verified deletion request), we
-            remove associated Firebase Auth and Cardilyn Firestore data as described on the{' '}
+            We keep account and family health data while your Android account is active. After
+            you delete your account (or we complete a verified deletion request), we remove the
+            associated Firebase Auth and Cardilyn Firestore data as described on the{' '}
             <Link to="/delete-account/">delete account</Link> page, except limited records we may
             need to keep temporarily for security, abuse prevention, or legal obligations, and
             copies you already shared outside the app.
@@ -251,21 +256,34 @@ export default function PrivacyPolicy() {
         </section>
 
         <section className="privacy-card">
+          <h2>Both apps</h2>
+          <ul>
+            <li>We do not sell personal or health data to data brokers or advertisers.</li>
+            <li>We do not use health data for advertising.</li>
+            <li>
+              The <strong>website contribution form</strong> on this site may use FormSubmit to
+              deliver messages to {SUPPORT_EMAIL}; it is separate from the mobile apps.
+            </li>
+          </ul>
+        </section>
+
+        <section className="privacy-card">
           <h2>Children</h2>
           <p>
             Cardilyn is intended for adults managing family health information. It is not directed
             at children under 13 (or the minimum age required in your country). Do not create an
-            account for a child with Google Sign-In or email if local law requires parental
-            consent you cannot provide.
+            Android account for a child if local law requires parental consent you cannot provide.
           </p>
         </section>
 
         <section className="privacy-card">
           <h2>Security</h2>
           <p>
-            We use Firebase Authentication and Google Cloud infrastructure with industry-standard
-            protections. No method of transmission or storage is 100% secure; please use a strong
-            password for email accounts and protect your device lock screen.
+            On iOS, your data stays on your iPhone and is protected by iOS data protection; keep a
+            passcode on your device. On Android, account data is stored with Firebase
+            Authentication and Google Cloud infrastructure using industry-standard protections.
+            No method of transmission or storage is 100% secure; use a strong password and protect
+            your device lock screen.
           </p>
         </section>
 
@@ -285,7 +303,7 @@ export default function PrivacyPolicy() {
             <a href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a>
           </p>
           <p>
-            Account deletion help:{' '}
+            Android account deletion help:{' '}
             <Link to="/delete-account/">www.cardilyn.com/delete-account/</Link>
           </p>
         </section>

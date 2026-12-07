@@ -26,12 +26,31 @@ export default function DeleteAccount() {
       <main className="privacy-main">
         <h1>Delete your Cardilyn account</h1>
         <p className="privacy-meta">
-          Last updated: September 25, 2026 · Contact:{' '}
+          Last updated: December 7, 2026 · Contact:{' '}
           <a href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a>
         </p>
 
         <section className="privacy-card">
-          <h2>Delete in the app (fastest)</h2>
+          <h2>iPhone (iOS): no account to delete</h2>
+          <p>
+            Cardilyn for iOS has no account and no sign-in. Everything you enter is stored only
+            on your iPhone, and we keep no copy on any server.
+          </p>
+          <ol>
+            <li>Open Cardilyn and go to <strong>Settings</strong></li>
+            <li>Tap <strong>Erase all data</strong> and confirm</li>
+          </ol>
+          <p>
+            Deleting the app also removes all of its data. Data in Apple Health is managed by
+            Apple and is not removed by Cardilyn. Reports you already sent (for example by Mail
+            or WhatsApp) are outside Cardilyn.
+          </p>
+        </section>
+
+        <p>The rest of this page applies to <strong>Cardilyn for Android</strong>.</p>
+
+        <section className="privacy-card">
+          <h2>Android: delete in the app (fastest)</h2>
           <ol>
             <li>Open Cardilyn and sign in with the account you want to remove</li>
             <li>Go to <strong>Settings</strong></li>
@@ -44,7 +63,7 @@ export default function DeleteAccount() {
         </section>
 
         <section className="privacy-card">
-          <h2>Request deletion by email</h2>
+          <h2>Android: request deletion by email</h2>
           <p>
             If you cannot open the app, email{' '}
             <a href={DELETE_MAIL}>{SUPPORT_EMAIL}</a> from the address on your Cardilyn
@@ -57,7 +76,7 @@ export default function DeleteAccount() {
         </section>
 
         <section className="privacy-card">
-          <h2>What is deleted</h2>
+          <h2>Android: what is deleted</h2>
           <ul>
             <li>Your Firebase Authentication account</li>
             <li>
@@ -73,11 +92,11 @@ export default function DeleteAccount() {
         </section>
 
         <section className="privacy-card">
-          <h2>What is not deleted automatically</h2>
+          <h2>Android: what is not deleted automatically</h2>
           <ul>
             <li>
-              Health data that remains only on your device in Apple Health or Health
-              Connect (revoke access in system settings if you want)
+              Health data that remains on your device in Health Connect (revoke access in
+              system settings if you want)
             </li>
             <li>
               Reports or files you already shared outside Cardilyn (for example Email or
@@ -91,7 +110,7 @@ export default function DeleteAccount() {
         </section>
 
         <section className="privacy-card">
-          <h2>Family owners</h2>
+          <h2>Android: family owners</h2>
           <p>
             If you own a family with other members, remove or transfer members first (or
             ask them to leave), then delete your account. Otherwise deletion may be blocked
